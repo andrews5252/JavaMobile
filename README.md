@@ -68,11 +68,6 @@
 
 # 
 
-# \## Következő mérföldkő (Roadmap v2.0)
-
-# \* REST API integráció saját backend szerverrel (HTTPS / JSON)
-
-# \* Helyi adattárolás offline működéshez
 
 
 
